@@ -24,3 +24,5 @@ Goal: Predict weekly earnings from activity known at prediction time.
 **Modeling note:** If the goal is to predict earnings before a week starts, weekly active hours and completed deliveries are unknown and cannot be inputs without separately forecasting them. If the goal is an earnings estimator based on planned or assumed weekly activity, those inputs can be supplied as scenarios. Never use fare or tips as inputs to predict their own sum.
 
 
+
+
