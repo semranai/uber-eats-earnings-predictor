@@ -4,3 +4,5 @@ scikit-learn==1.9.1
 streamlit>=1.40,<2
 matplotlib>=3.9,<4
 joblib
+
+
